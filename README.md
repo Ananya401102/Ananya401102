@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Ananya! 👋
 
-<!--
-**Ananya401102/Ananya401102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 CSE Student | 📊 Data Science Enthusiast | 🤖 ML Explorer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about **Data Science, Machine Learning, and Artificial Intelligence**.
+I enjoy turning ideas and raw data into projects that actually work. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently learning
+
+* 🐍 Python & Data Science
+* 📊 Data Analysis & Visualization
+* 🤖 Machine Learning
+* 🧠 AI & Deep Learning
+* 💻 Problem Solving & DSA
+
+### 🔭 Currently working on
+
+* Building ML & Data Science projects
+* Exploring real-world datasets
+* Improving my programming and problem-solving skills
+
+### 🤝 Looking to collaborate on
+
+Open-source projects, ML experiments, data-driven projects, and interesting ideas!
+
+### ⚡ Fun fact
+
+> I'm probably either coding, analyzing data, or wondering why the code worked five minutes ago. 😄
+
+### 🛠️ Tech Stack
+
+`Python` `C` `C++` `SQL` `Pandas` `NumPy` `Scikit-learn` `Git` `GitHub`
+
+---
+
+⭐ *Learning. Building. Experimenting. Repeating.*
