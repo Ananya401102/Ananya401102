@@ -1,36 +1,22 @@
 # Hi there, I'm Ananya! 👋
 
-### 💻 CSE Student | 📊 Data Science Enthusiast | 🤖 ML Explorer
+💻 **CSE Student** | 📊 **Data Science Enthusiast** | 🤖 **ML Explorer**
 
-I'm a Computer Science student passionate about **Data Science, Machine Learning, and Artificial Intelligence**.
-I enjoy turning ideas and raw data into projects that actually work. 🚀
+I'm passionate about **Data Science, Machine Learning, and AI**. I enjoy learning new technologies, working with data, and building projects that turn ideas into something useful.
 
-### 🌱 Currently learning
+🌱 **Currently learning:** Python, Data Science, Machine Learning & DSA
+🔭 **Working on:** Personal projects and exploring real-world applications of ML
+🤝 **Interested in:** Open source, collaboration, and interesting tech projects
 
-* 🐍 Python & Data Science
-* 📊 Data Analysis & Visualization
-* 🤖 Machine Learning
-* 🧠 AI & Deep Learning
-* 💻 Problem Solving & DSA
+### 🛠️ Tech & Tools
 
-### 🔭 Currently working on
+`Python` `C` `C++` `SQL` `Pandas` `NumPy` `Scikit-learn` `Git`
 
-* Building ML & Data Science projects
-* Exploring real-world datasets
-* Improving my programming and problem-solving skills
+> 🚀 *Learning something new, building something better.*
 
-### 🤝 Looking to collaborate on
-
-Open-source projects, ML experiments, data-driven projects, and interesting ideas!
 
 ### ⚡ Fun fact
 
 > I'm probably either coding, analyzing data, or wondering why the code worked five minutes ago. 😄
-
-### 🛠️ Tech Stack
-
-`Python` `C` `C++` `SQL` `Pandas` `NumPy` `Scikit-learn` `Git` `GitHub`
-
----
 
 ⭐ *Learning. Building. Experimenting. Repeating.*
