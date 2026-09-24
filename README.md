@@ -10,7 +10,7 @@ I'm passionate about **Data Science, Machine Learning, and AI**. I enjoy learnin
 
 ### 🛠️ Tech & Tools
 
-`Python` `C` `C++` `SQL` `Pandas` `NumPy` `Scikit-learn` `Git`
+`Python` `C` `C++` `SQL` `Pandas` `NumPy` `Scikit-learn` `Git` 'Jira' 'PowerBI' 'Tablaeu' 'Pandas', 'Numpy'
 
 > 🚀 *Learning something new, building something better.*
 
